@@ -12,3 +12,12 @@ The dataset consists of scraped HTML product pages from the Samsung UK store, pa
 
 - **DualGraph_scraping**: Code used to scrape this dataset - https://github.com/SamsungLabs/DualGraph_scraping
 - **DualGraph**: Main project including raw data preprocessing and evaluation code - https://github.com/SamsungLabs/DualGraph
+
+
+## License
+
+- **Data**: The SpecsQA dataset is licensed under the Creative Commons Attribution-NoDerivatives 4.0 International License (CC BY-ND 4.0).
+For the full license text, see the [LICENSE](./LICENSE.md).
+
+
+ © 2026 Samsung Labs. All rights reserved.
