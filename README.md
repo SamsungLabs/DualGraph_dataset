@@ -1,3 +1,5 @@
+[![Data License: CC BY--ND 4.0](https://img.shields.io/badge/Data%20License-CC%20BY--ND%204.0-blue.svg)](https://creativecommons.org/licenses/by-nd/4.0/)
+
 # DualGraph - SpecsQA Dataset
 
 This repository contains the raw scraped data for the SpecsQA dataset used in the DualGraph project.
